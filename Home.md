@@ -1,0 +1,1 @@
+In this wiki, I will attempt to put all the helpful information I have for using a Mac Mini as an emulation station style retro machine.
