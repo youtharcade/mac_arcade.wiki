@@ -7,7 +7,7 @@ Emulation Station Desktop Edition
 * Retroarch
 * PPSSPP Standalone
 * CEMU
-* Citra
+* [[Citra]]
 * Xemu
 * RCPS3
 * AetherSX2
